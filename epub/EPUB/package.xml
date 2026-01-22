@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="3.0" xml:lang="en" unique-identifier="pub-id" prefix="cc: http://creativecommons.org/ns# rendition: http://www.idpf.org/vocab/rendition/# kotobee: https://www.kotobee.com/vocab# ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/" xmlns="http://www.idpf.org/2007/opf">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+
+        <dc:title id="title">Relasi dan Fungsi - Modul Ajar Berbasis Deep Learning</dc:title>
+
+        <dc:identifier id="pub-id">urn:uuid:cbe95902-d5f1-48f6-92f8-30708bd4420c</dc:identifier>
+        <meta name="cover" content="img6" />
+
+        <dc:creator>MARHANI</dc:creator>
+        <dc:publisher>N/A</dc:publisher>
+        <dc:rights>Kotobee</dc:rights>
+        <dc:language>en</dc:language>
+        <dc:description>No description available</dc:description>
+        <meta property="dcterms:modified">2026-01-23T02:17:08Z</meta>
+        <meta property="rendition:layout">reflowable</meta>
+        <meta property="rendition:orientation">auto</meta>
+        <meta property="ibooks:interactive">true</meta>
+        <meta property="ibooks:specified-fonts">false</meta>
+        <meta property="kotobee:version">1.9.5</meta>
+        <meta property="kotobee:build">3718</meta>
+        
+        
+
+        <!-- DAISY requirements -->
+        <meta property="schema:accessMode">textual</meta>
+        <meta property="schema:accessMode">visual</meta>
+        <meta property="schema:accessModeSufficient">textual, visual</meta>
+        <meta property="schema:accessibilityFeature">structuralNavigation</meta> 
+        <meta property="schema:accessibilityHazard">none</meta> 
+        <meta property="schema:accessibilitySummary">The publication contains structural and page navigation.</meta>
+
+
+    </metadata>
+    <manifest>
+        <item id="html0" href="xhtml/raw/s6pif1.xhtml" media-type="application/xhtml+xml"/>
+<item id="html1" href="xhtml/raw/ssp0t4.xhtml" media-type="application/xhtml+xml"/>
+<item id="html2" href="xhtml/raw/s4t2xb.xhtml" media-type="application/xhtml+xml"/>
+<item id="html3" href="xhtml/raw/szpamw.xhtml" media-type="application/xhtml+xml"/>
+<item id="html4" href="xhtml/raw/sutvsi.xhtml" media-type="application/xhtml+xml"/>
+<item id="html5" href="xhtml/raw/sjpc5h.xhtml" media-type="application/xhtml+xml"/>
+<item id="html6" href="xhtml/raw/s22whj.xhtml" media-type="application/xhtml+xml"/>
+<item id="html7" href="xhtml/raw/s2c35p.xhtml" media-type="application/xhtml+xml"/>
+<item id="html8" href="xhtml/raw/sqdf96.xhtml" media-type="application/xhtml+xml"/>
+<item id="html9" href="xhtml/raw/sp6f5a.xhtml" media-type="application/xhtml+xml"/>
+<item id="contents" href="xhtml/raw/contents.xhtml"  properties="nav" media-type="application/xhtml+xml"/>
+<item id="ncx" href="xhtml/raw/contents.ncx"  media-type="application/x-dtbncx+xml"/>
+<item id="img0" href="imgs/1000914859.jpg" media-type="image/jpeg"/>
+<item id="img1" href="imgs/1000914862.png" media-type="image/png"/>
+<item id="img2" href="imgs/1000914863.jpg" media-type="image/jpeg"/>
+<item id="img3" href="imgs/1000914868.png" media-type="image/png"/>
+<item id="img4" href="imgs/1000914872.jpg" media-type="image/jpeg"/>
+<item id="img5" href="imgs/1000914873.png" media-type="image/png"/>
+<item id="img6" href="imgs/cover1.png" properties="cover-image" media-type="image/png"/>
+<item id="img7" href="imgs/equation118.png" media-type="image/png"/>
+<item id="img8" href="imgs/equation123.png" media-type="image/png"/>
+<item id="img9" href="imgs/equation142.png" media-type="image/png"/>
+<item id="img10" href="imgs/equation156.png" media-type="image/png"/>
+<item id="img11" href="imgs/equation162.png" media-type="image/png"/>
+<item id="img12" href="imgs/equation182.png" media-type="image/png"/>
+<item id="img13" href="imgs/equation183.png" media-type="image/png"/>
+<item id="img14" href="imgs/equation186.png" media-type="image/png"/>
+<item id="img15" href="imgs/equation2.png" media-type="image/png"/>
+<item id="img16" href="imgs/equation20.png" media-type="image/png"/>
+<item id="img17" href="imgs/equation204.png" media-type="image/png"/>
+<item id="img18" href="imgs/equation210.png" media-type="image/png"/>
+<item id="img19" href="imgs/equation211.png" media-type="image/png"/>
+<item id="img20" href="imgs/equation220.png" media-type="image/png"/>
+<item id="img21" href="imgs/equation287.png" media-type="image/png"/>
+<item id="img22" href="imgs/equation381.png" media-type="image/png"/>
+<item id="img23" href="imgs/equation393.png" media-type="image/png"/>
+<item id="img24" href="imgs/equation413.png" media-type="image/png"/>
+<item id="img25" href="imgs/equation430.png" media-type="image/png"/>
+<item id="img26" href="imgs/equation467.png" media-type="image/png"/>
+<item id="img27" href="imgs/equation477.png" media-type="image/png"/>
+<item id="img28" href="imgs/equation485.png" media-type="image/png"/>
+<item id="img29" href="imgs/equation530.png" media-type="image/png"/>
+<item id="img30" href="imgs/equation563.png" media-type="image/png"/>
+<item id="img31" href="imgs/equation597.png" media-type="image/png"/>
+<item id="img32" href="imgs/equation620.png" media-type="image/png"/>
+<item id="img33" href="imgs/equation626.png" media-type="image/png"/>
+<item id="img34" href="imgs/equation63.png" media-type="image/png"/>
+<item id="img35" href="imgs/equation642.png" media-type="image/png"/>
+<item id="img36" href="imgs/equation733.png" media-type="image/png"/>
+<item id="img37" href="imgs/equation749.png" media-type="image/png"/>
+<item id="img38" href="imgs/equation757.png" media-type="image/png"/>
+<item id="img39" href="imgs/equation788.png" media-type="image/png"/>
+<item id="img40" href="imgs/equation81.png" media-type="image/png"/>
+<item id="img41" href="imgs/equation876.png" media-type="image/png"/>
+<item id="img42" href="imgs/equation877.png" media-type="image/png"/>
+<item id="img43" href="imgs/equation885.png" media-type="image/png"/>
+<item id="img44" href="imgs/equation943.png" media-type="image/png"/>
+<item id="img45" href="imgs/equation966.png" media-type="image/png"/>
+<item id="img46" href="imgs/thumbs/thumb_img_2026010503.jpg" media-type="image/jpeg"/>
+<item id="img47" href="imgs/thumbs/thumb_img_20260105_2.jpg" media-type="image/jpeg"/>
+<item id="img48" href="imgs/thumbs/thumb_img_20260107_0.jpg" media-type="image/jpeg"/>
+<item id="img49" href="../_kmeta/ktemplate/icon.png" media-type="image/png"/>
+
+    </manifest>
+    <spine toc="ncx">
+        <itemref idref="html0" properties="rendition:layout-reflowable"/>
+<itemref idref="html1" properties="rendition:layout-reflowable"/>
+<itemref idref="html2" properties="rendition:layout-reflowable"/>
+<itemref idref="html3" properties="rendition:layout-reflowable"/>
+<itemref idref="html4" properties="rendition:layout-reflowable"/>
+<itemref idref="html5" properties="rendition:layout-reflowable"/>
+<itemref idref="html6" properties="rendition:layout-reflowable"/>
+<itemref idref="html7" properties="rendition:layout-reflowable"/>
+<itemref idref="html8" properties="rendition:layout-reflowable"/>
+<itemref idref="html9" properties="rendition:layout-reflowable"/>
+
+    </spine>
+
+    
+    
+</package>
